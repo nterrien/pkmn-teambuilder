@@ -697,7 +697,7 @@ pokemons = [{'name': 'Bulbasaur', 'types': ['Grass', 'Poison'], 'abilities': ['O
 {'name': 'Petilil', 'types': ['Grass'], 'abilities': ['Chlorophyll', 'Own Tempo', 'Leaf Guard'], 'region': 'Unova', 'isMega': false, 'final': false}, 
 {'name': 'Lilligant', 'types': ['Grass'], 'abilities': ['Chlorophyll', 'Own Tempo', 'Leaf Guard'], 'region': 'Unova', 'isMega': false, 'final': true}, 
 {'name': 'Lilligant-Hisui', 'types': ['Grass', 'Fighting'], 'abilities': ['Chlorophyll', 'Hustle', 'Leaf Guard'], 'region': 'Hisui', 'isMega': false, 'final': true}, 
-{'name': 'Basculin', 'types': ['Water'], 'abilities': ['Reckless', 'Adaptability', 'Mold Breaker'], 'region': 'Unova', 'isMega': false, 'final': false}, 
+{'name': 'Basculin', 'types': ['Water'], 'abilities': ['Reckless', 'Adaptability', 'Mold Breaker'], 'region': 'Unova', 'isMega': false, 'final': true}, 
 {'name': 'Sandile', 'types': ['Ground', 'Dark'], 'abilities': ['Intimidate', 'Moxie', 'Anger Point'], 'region': 'Unova', 'isMega': false, 'final': false}, 
 {'name': 'Krokorok', 'types': ['Ground', 'Dark'], 'abilities': ['Intimidate', 'Moxie', 'Anger Point'], 'region': 'Unova', 'isMega': false, 'final': false}, 
 {'name': 'Krookodile', 'types': ['Ground', 'Dark'], 'abilities': ['Intimidate', 'Moxie', 'Anger Point'], 'region': 'Unova', 'isMega': false, 'final': true}, 
